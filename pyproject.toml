@@ -1,5 +1,5 @@
 [project]
-name = "peribat"
+name = "wireless-device-battery"
 version = "0.2.0"
 description = "Battery levels of wireless peripherals, next to the Windows system tray"
 readme = "README.md"
@@ -8,7 +8,7 @@ requires-python = ">=3.9"
 dependencies = ["pystray>=0.19", "Pillow>=10.0", "hidapi>=0.14"]
 
 [project.scripts]
-peribat = "peribat.app:main"
+wireless-device-battery = "wireless_device_battery.app:main"
 
 [tool.setuptools]
-packages = ["peribat", "peribat.sources", "peribat.ui"]
+packages = ["wireless_device_battery", "wireless_device_battery.sources", "wireless_device_battery.ui"]

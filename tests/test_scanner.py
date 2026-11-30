@@ -1,8 +1,8 @@
 import types
 import unittest
 
-from peribat.model import Reading
-from peribat.sources import Scanner
+from wireless_device_battery.model import Reading
+from wireless_device_battery.sources import Scanner
 
 
 def fake_source(key, readings=None, interval=0, fail=False):

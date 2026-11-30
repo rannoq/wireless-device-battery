@@ -30,7 +30,7 @@ position and which devices are shown.
 Logitech and Bluetooth have been tried on real hardware. The Razer, SteelSeries
 and Corsair support follows the public protocol documentation (OpenRazer and
 HeadsetControl) and is covered by unit tests, but has not been verified against
-every device. If a device is missing, run `python -m peribat --diag` and open an
+every device. If a device is missing, run `python -m wireless_device_battery --diag` and open an
 issue with the output.
 
 Not supported: devices that keep their battery level to themselves, such as
@@ -54,13 +54,13 @@ See all versions on the [Releases page](https://github.com/rannoq/wireless-devic
 git clone https://github.com/rannoq/wireless-device-battery.git
 cd wireless-device-battery
 py -3.13 -m pip install -r requirements.txt
-py -3.13 peribat.pyw
+py -3.13 wireless_device_battery.pyw
 ```
 
 For the source installation, you need Windows 10 or 11 and Python 3.9 or newer.
 Keep the folder where it is; the
 autostart entry points to it (it is repaired automatically if you move it and
-start peribat once from the new place).
+start Wireless Device Battery once from the new place).
 
 ## Usage
 
@@ -69,8 +69,8 @@ icon. The settings are saved to `%APPDATA%\peribat\settings.json`, the log to
 `%LOCALAPPDATA%\peribat\peribat.log`.
 
 ```powershell
-py -3.13 -m peribat --diag     # what Windows shows and what each source reads
-py -3.13 -m peribat --debug    # verbose log
+py -3.13 -m wireless_device_battery --diag     # what Windows shows and what each source reads
+py -3.13 -m wireless_device_battery --debug    # verbose log
 ```
 
 ## How it works
@@ -95,7 +95,7 @@ py -m unittest discover -s tests -t .
 ```
 
 The tests need only Pillow and run on any system. Adding a source means adding a
-module to `peribat/sources/` with `KEY`, `LABEL` and `scan()`, and listing it in
+module to `wireless_device_battery/sources/` with `KEY`, `LABEL` and `scan()`, and listing it in
 `sources/__init__.py`.
 
 ## Protocol references

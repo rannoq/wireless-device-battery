@@ -1,4 +1,4 @@
-"""``python -m peribat --diag``: what Windows shows, and what every source makes of it."""
+"""``python -m wireless_device_battery --diag``: what Windows shows, and what every source makes of it."""
 from __future__ import annotations
 
 import logging
@@ -14,7 +14,7 @@ VENDORS = {0x046D: "Logitech", 0x1532: "Razer", 0x1038: "SteelSeries", 0x1B1C: "
 
 def run() -> int:
     logging.basicConfig(level=logging.DEBUG, format="  [%(name)s] %(message)s")
-    print(f"peribat {__version__}, Python {platform.python_version()}, {platform.platform()}")
+    print(f"wireless_device_battery {__version__}, Python {platform.python_version()}, {platform.platform()}")
     print(f"hidapi: {'available' if _hid.available() else 'NOT installed'}\n")
 
     for vendor_id, name in VENDORS.items():

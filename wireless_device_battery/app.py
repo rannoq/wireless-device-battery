@@ -19,7 +19,7 @@ from .ui.render import Cell
 from .ui.settings_window import Hooks, SettingsWindow
 from .ui.widget import Widget
 
-log = logging.getLogger("peribat")
+log = logging.getLogger("wireless_device_battery")
 
 GRAY = "#9a9a9a"
 RETRY_SECONDS = 10      # re-scan quickly while a known device is not answering
@@ -218,6 +218,6 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     _setup_logging("--debug" in args)
     if _already_running():
         return 1
-    log.info("peribat %s starting", __version__)
+    log.info("Wireless Device Battery %s starting", __version__)
     App().run()
     return 0

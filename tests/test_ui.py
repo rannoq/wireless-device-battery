@@ -1,8 +1,8 @@
 import unittest
 
-from peribat.kinds import KINDS, guess_kind
-from peribat.ui import icons
-from peribat.ui.render import Cell, render_row
+from wireless_device_battery.kinds import KINDS, guess_kind
+from wireless_device_battery.ui import icons
+from wireless_device_battery.ui.render import Cell, render_row
 
 
 class KindTests(unittest.TestCase):

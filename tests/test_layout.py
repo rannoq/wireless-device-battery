@@ -1,6 +1,6 @@
 import unittest
 
-from peribat.layout import Taskbar, is_off_screen, widget_position
+from wireless_device_battery.layout import Taskbar, is_off_screen, widget_position
 
 
 class LayoutTests(unittest.TestCase):

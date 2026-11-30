@@ -11,7 +11,7 @@ log = logging.getLogger(__name__)
 
 RUN_KEY = r"Software\Microsoft\Windows\CurrentVersion\Run"
 VALUE_NAME = "peribat"
-LAUNCHER = Path(__file__).resolve().parent.parent / "peribat.pyw"
+LAUNCHER = Path(__file__).resolve().parent.parent / "wireless_device_battery.pyw"
 
 
 def command() -> str:

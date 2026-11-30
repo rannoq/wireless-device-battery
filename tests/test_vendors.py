@@ -1,6 +1,6 @@
 import unittest
 
-from peribat.sources import bluetooth, corsair, razer, steelseries, xinput
+from wireless_device_battery.sources import bluetooth, corsair, razer, steelseries, xinput
 
 
 class RazerTests(unittest.TestCase):
