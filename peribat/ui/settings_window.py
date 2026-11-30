@@ -29,7 +29,7 @@ class SettingsWindow:
         self.alive = True
         self._variables: list = []  # tk variables are dropped when garbage collected
         self.win = tk.Toplevel(root)
-        self.win.title("peribat settings")
+        self.win.title("Wireless Device Battery settings")
         self.win.resizable(False, False)
         self.win.protocol("WM_DELETE_WINDOW", self.close)
 

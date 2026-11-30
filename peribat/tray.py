@@ -35,7 +35,7 @@ class Tray:
                  on_quit: Callable[[], None]) -> None:
         self._devices = devices
         self._color_for = color_for
-        self._icon = pystray.Icon("peribat", make_image(None, color_for(None)), "peribat",
+        self._icon = pystray.Icon("peribat", make_image(None, color_for(None)), "Wireless Device Battery",
                                   menu=pystray.Menu(lambda: self._menu(
                                       on_settings, on_refresh, widget_enabled, toggle_widget,
                                       autostart_enabled, toggle_autostart, on_quit)))

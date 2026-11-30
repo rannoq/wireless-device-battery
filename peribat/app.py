@@ -201,8 +201,8 @@ def _already_running() -> bool:
     already = ctypes.get_last_error() == 183  # ERROR_ALREADY_EXISTS
     if already:
         ctypes.windll.user32.MessageBoxW(
-            None, "peribat is already running (look for its icon next to the clock).\n\n"
-                  "Quit it from the tray icon first if you want to start it again.", "peribat", 0x40)
+            None, "Wireless Device Battery is already running (look for its icon next to the clock).\n\n"
+                  "Quit it from the tray icon first if you want to start it again.", "Wireless Device Battery", 0x40)
     return already
 
 

@@ -15,6 +15,8 @@ LAUNCHER = Path(__file__).resolve().parent.parent / "peribat.pyw"
 
 
 def command() -> str:
+    if getattr(sys, "frozen", False):
+        return f'"{sys.executable}"'
     python = Path(sys.executable)
     if python.name.lower() == "python.exe":
         python = python.with_name("pythonw.exe")

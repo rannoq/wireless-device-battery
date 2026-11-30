@@ -1,4 +1,4 @@
-# peribat
+# Wireless Device Battery
 
 Battery levels of your wireless mouse, keyboard, headset and controller, right
 next to the Windows system tray. Click the widget to change colours, size,
@@ -33,6 +33,12 @@ Not supported: devices that keep their battery level to themselves, such as
 most generic 2.4 GHz keyboards and AirPods on Windows.
 
 ## Install
+
+### Windows installer
+
+Download `WirelessDeviceBatterySetup.exe` from [Releases](https://github.com/rannoq/peribat/releases) once a release is published. Run the installer and launch the app. No separate Python or Git installation is needed. Windows may show a warning for an unsigned installer.
+
+### Install from source
 
 ```powershell
 git clone https://github.com/rannoq/peribat.git
