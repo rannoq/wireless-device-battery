@@ -1,7 +1,7 @@
 import unittest
 
-from peribat.sources import logitech
-from peribat.sources.logitech import Channel
+from wireless_device_battery.sources import logitech
+from wireless_device_battery.sources.logitech import Channel
 
 
 class FakeDevice:

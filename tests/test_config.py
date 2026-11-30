@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from peribat.config import DEFAULTS, Settings
+from wireless_device_battery.config import DEFAULTS, Settings
 
 
 class SettingsTests(unittest.TestCase):

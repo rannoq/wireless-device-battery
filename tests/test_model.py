@@ -1,6 +1,6 @@
 import unittest
 
-from peribat.model import Reading, Tracker
+from wireless_device_battery.model import Reading, Tracker
 
 
 class Clock:
