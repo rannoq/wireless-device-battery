@@ -4,6 +4,10 @@ Battery levels of your wireless mouse, keyboard, headset and controller, right
 next to the Windows system tray. Click the widget to change colours, size,
 position and which devices are shown.
 
+## Screenshot
+
+![Wireless Device Battery in the Windows taskbar showing 82% battery](images/wireless-device-battery.webp)
+
 - Icon per device type (mouse, keyboard, headset, controller), colour by battery level
 - Lowest battery only, or every device
 - Low battery notification, charging indicator
@@ -34,20 +38,27 @@ most generic 2.4 GHz keyboards and AirPods on Windows.
 
 ## Install
 
-### Windows installer
+### Windows installer (recommended)
 
-Download `WirelessDeviceBatterySetup.exe` from [Releases](https://github.com/rannoq/peribat/releases) once a release is published. Run the installer and launch the app. No separate Python or Git installation is needed. Windows may show a warning for an unsigned installer.
+**[Download WirelessDeviceBatterySetup.exe](https://github.com/rannoq/wireless-device-battery/releases/download/v0.2.0/WirelessDeviceBatterySetup.exe)**
 
-### Install from source
+Download and run the installer. No separate Python or Git installation is required.
+The app can start automatically when you sign in to Windows; this can be changed
+from its settings or tray menu. Windows may show a warning for an unsigned installer.
+
+See all versions on the [Releases page](https://github.com/rannoq/wireless-device-battery/releases).
+
+### Install from source (for developers)
 
 ```powershell
-git clone https://github.com/rannoq/peribat.git
-cd peribat
+git clone https://github.com/rannoq/wireless-device-battery.git
+cd wireless-device-battery
 py -3.13 -m pip install -r requirements.txt
 py -3.13 peribat.pyw
 ```
 
-Windows 10 or 11 and Python 3.9 or newer. Keep the folder where it is; the
+For the source installation, you need Windows 10 or 11 and Python 3.9 or newer.
+Keep the folder where it is; the
 autostart entry points to it (it is repaired automatically if you move it and
 start peribat once from the new place).
 
